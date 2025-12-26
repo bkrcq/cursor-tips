@@ -1,0 +1,5 @@
+---
+alwaysApply: true
+---
+
+context: when I work in the company network, this project is restricted by network which is slow and file size  <= 200 KiB or or http request <= 50 KiB !
